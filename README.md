@@ -1,21 +1,63 @@
-❤️ Heart Disease Prediction System
-📌 Project Overview
+# ❤️ Heart Disease Prediction System
 
-This project predicts whether a person has Heart Disease or not using Machine Learning.
+This project predicts whether a person has heart disease using Machine Learning.
 
-The system takes patient health details such as:
+The model analyzes patient details like:
 
-Age
-Gender
-Blood Pressure
-Cholesterol
-Chest Pain type
-Heart Rate
-Blood Sugar
-ECG result
-Other medical values
+- Age
+- Gender
+- Chest Pain Type
+- Resting Blood Pressure
+- Cholesterol Level
+- Fasting Blood Sugar
+- Rest ECG Result
+- Maximum Heart Rate
+- Exercise Induced Angina
+- Oldpeak (heart stress level)
+- Slope of heart graph
+- Number of major blood vessels
+- Thal test result
 
-Based on these inputs, the model predicts:
+and gives prediction whether the person has heart disease or not.
 
-⚠ Person has Heart Disease
-✅ Person is Healthy
+
+## 🧠 Machine Learning Model Used
+
+The system uses:
+
+- Logistic Regression
+- SVM
+- RandomForest
+- Treeclassifier
+- K-neighbors
+
+## 🛠 Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Streamlit
+- Pickle
+
+
+## ▶ How to Run the Project
+
+Install required libraries:
+
+pip install -r requirements.txt
+
+Run the application:
+
+streamlit run app.py
+
+
+## 💻 Output
+
+The system shows:
+
+Person has Heart Disease
+
+or
+
+Person is Healthy
